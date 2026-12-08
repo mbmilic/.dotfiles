@@ -24,3 +24,11 @@ alias renovatio_aws_login='aws sts get-caller-identity --profile AdministratorAc
 ######Entrio 
 alias claude-entrio='CLAUDE_CONFIG_DIR=~/.claude-entrio claude'
 alias claude-sevenm='CLAUDE_CONFIG_DIR=~/.claude claude'
+
+######Keeper
+alias claude-keeper='CLAUDE_CONFIG_DIR=~/.claude-keeper claude'
+
+ 
+
+# Undo app text enlargement after changing Omarchy text size
+alias reset_scaling='gsettings set org.gnome.desktop.interface text-scaling-factor 1.0'

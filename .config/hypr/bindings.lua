@@ -7,7 +7,7 @@ o.bind("SUPER + ALT + RETURN", "Tmux", 'uwsm-app -- xdg-terminal-exec --dir="$(o
 
 -- File manager on SUPER+SHIFT+E (default is now Email in Quattro)
 hl.unbind("SUPER + SHIFT + E")
-o.bind("SUPER + SHIFT + E", "File manager", { launch = "nautilus --new-window" })
+o.bind("SUPER + SHIFT + E", "File manager", { omarchy = "files" })
 
 -- Toggle touchpad
 hl.unbind("SUPER + SHIFT + T")
@@ -36,7 +36,7 @@ hl.unbind("SUPER + SHIFT + B")
 o.bind(
 	"SUPER + SHIFT + B",
 	"Browser",
-	{ launch = "brave --enable-features=UseOzonePlatform --ozone-platform=wayland --force-device-scale-factor=1" }
+	{ launch = "brave" }
 )
 
 hl.unbind("SUPER + SHIFT + ALT + B")
@@ -59,6 +59,6 @@ o.bind("SUPER + SHIFT + A", "ChatGPT", { launch = "brave https://chatgpt.com" })
 -- Dictation keys from before Alt + Space and Right Alt became the defaults.
 -- Remove these lines to give the keys back to applications.
 if o.dictation_installed and o.dictation_installed() then
-  o.bind("SUPER + CTRL + X", "Toggle dictation", "omarchy-dictation toggle")
+  o.rebind("SUPER + CTRL + X", "Toggle dictation", "omarchy-dictation toggle")
   o.bind_hold("F9", "Start dictation (push-to-talk)", "omarchy-dictation start", "Stop dictation (push-to-talk)", "omarchy-dictation stop")
 end
